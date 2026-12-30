@@ -1,8 +1,16 @@
 {
-  "latestVersionCode": 1,
-  "latestVersionName": "1.0",
-  "apkUrl": "",
+  "latestVersionCode": 2,
+  "latestVersionName": "2.0",
+  "apkUrl": "https://github.com/muzafferpolat/okuma-defteri-releases/releases/download/v2.0/app-debug.apk",
   "releases": [
+    {
+      "versionCode": 2,
+      "versionName": "2.0",
+      "date": "2026-12-30",
+      "notes": [
+        "v2.0 sürümü - Google AI Studio üzerinden derlenen ilk dağıtım"
+      ]
+    },
     {
       "versionCode": 1,
       "versionName": "1.0",
