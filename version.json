@@ -1,8 +1,18 @@
 {
-  "latestVersionCode": 2,
-  "latestVersionName": "2.0",
-  "apkUrl": "https://github.com/muzafferpolat/okuma-defteri-releases/releases/download/v2.0/app-debug.apk",
+  "latestVersionCode": 3,
+  "latestVersionName": "2.1",
+  "apkUrl": "https://github.com/muzafferpolat/okuma-defteri-releases/releases/download/v2.1/app-debug.apk",
   "releases": [
+    {
+      "versionCode": 3,
+      "versionName": "2.1",
+      "date": "2026-12-31",
+      "notes": [
+        "Google giriş hatası [10] giderildi",
+        "GitHub Actions cache ile debug keystore parmak izi sabitlendi",
+        "google-services.json güncel istemci kimlikleriyle senkronlandı"
+      ]
+    },
     {
       "versionCode": 2,
       "versionName": "2.0",
